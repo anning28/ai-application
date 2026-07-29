@@ -15,43 +15,30 @@
 
 ```text
 计算机基础
-      │
       ▼
 Python + Linux + Git
-      │
       ▼
 后端开发（FastAPI）
-      │
       ▼
 LLM 基础原理
-      │
       ▼
 Prompt Engineering
-      │
       ▼
 Embedding & 向量数据库
-      │
       ▼
 RAG 检索增强
-      │
       ▼
 Agent 开发
-      │
       ▼
 MCP 工具开发
-      │
       ▼
 LangChain / LangGraph
-      │
       ▼
 AI Workflow（Dify、n8n）
-      │
       ▼
 模型部署（Ollama、vLLM）
-      │
       ▼
 生产环境部署（Docker、K8S、CI/CD）
-      │
       ▼
 完整 AI 项目开发
 ```
